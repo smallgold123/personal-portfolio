@@ -51,7 +51,7 @@ function Experience() {
           <article className="experience-card reverse">
             <div className="experience-image">
               <img
-                src="/images/international/new-year/cover.jpg"
+                src="/images/international/new-year/newyear.jpg"
                 alt="總統府前廣場元旦演出"
               />
             </div>
